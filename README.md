@@ -40,6 +40,23 @@ mint dev
 
 View your local preview at `http://localhost:3000`.
 
+## Mistral chat completion example
+
+`main.py` at the root of this repo is a minimal, runnable chat completion request against `mistral-small-latest` using the official Python SDK.
+
+Install the SDK and set your API key (generate one in [Mistral Studio](https://console.mistral.ai/api-keys) under **API Keys > Create new key**):
+
+```bash
+pip install mistralai
+export MISTRAL_API_KEY="your-key-here"
+```
+
+Run it from the project folder:
+
+```bash
+python main.py
+```
+
 ## Publishing changes
 
 Install our GitHub app from your [dashboard](https://dashboard.mintlify.com/settings/organization/github-app) to propagate changes from your repo to your deployment. Changes are deployed to production automatically after pushing to the default branch.
